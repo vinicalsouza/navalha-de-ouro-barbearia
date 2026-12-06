@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Navalha de Ouro Barbearia — barbearia premium em São Roque – SP. Corte, barba e estilo masculino. Site de demonstração para portfólio.">
+<link rel="icon" href="data:,">
+<title>Navalha de Ouro Barbearia — Corte, Barba e Estilo | Site de Demonstração</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F3EC; --bg-2:#EFE8DA; --surface:#FFFFFF; --card:#FFF9EF;
+  --ink:#1A1712; --muted:#6B6052;
+  --accent:#B8862B; --accent-dark:#8F6518; --accent-soft:#F5E7C8;
+  --dark:#171410; --dark-2:#221D16;
+  --gold:#C9A227; --line:#E3D8C3;
+  --header-bg:rgba(247,243,236,.92);
+  --shadow:0 18px 40px rgba(50,35,10,.14);
+  --radius:18px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14110D; --bg-2:#1A1611; --surface:#211C15; --card:#261F16;
+    --ink:#F5EDDE; --muted:#C4B49A;
+    --accent:#E0B34E; --accent-dark:#F0C96A; --accent-soft:#3A2E18;
+    --dark:#0F0D0A; --dark-2:#171310;
+    --gold:#E0B34E; --line:#3A3226;
+    --header-bg:rgba(20,17,13,.92);
+    --shadow:0 18px 40px rgba(0,0,0,.5);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.display{font-family:"Bebas Neue","Inter",sans-serif;line-height:1.05;letter-spacing:.02em;font-weight:400}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand-mark{width:44px;height:44px;border-radius:12px;background:var(--dark);color:var(--gold);display:grid;place-items:center;font-family:"Bebas Neue",sans-serif;font-size:24px;flex:none;border:1px solid var(--accent)}
+.brand strong{font-family:"Bebas Neue",sans-serif;font-size:23px;line-height:1;display:block;letter-spacing:.04em}
+.brand small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+nav.main{display:flex;gap:4px;align-items:center}
+nav.main a{text-decoration:none;font-weight:700;font-size:15px;padding:12px 14px;border-radius:999px;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{color:var(--ink);background:var(--card)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:13px 22px;border-radius:999px;border:0;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;transition:.2s;font-family:inherit}
+.btn-primary{background:var(--accent);color:#171106}
+.btn-primary:hover{background:var(--accent-dark);color:#fff}
+.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.btn-whats{background:#1FA855;color:#fff}
+.btn-whats:hover{background:#178A44}
+.btn-light{background:#fff;color:#171410}
+.btn-light:hover{background:var(--accent-soft)}
+.menu-btn{display:none;width:48px;height:48px;min-width:48px;border-radius:12px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:22px;color:var(--ink)}
+@media(max-width:860px){
+  nav.main{display:none;position:absolute;top:72px;left:16px;right:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;flex-direction:column;align-items:stretch;box-shadow:var(--shadow)}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 16px}
+  .menu-btn{display:grid;place-items:center}
+  .header-cta{display:none}
+}
+
+/* Hero */
+.hero{padding:52px 0 64px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:32px}.hero{padding:32px 0 48px}}
+.demo-tag{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--accent-dark);font-weight:800;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:20px}
+@media (prefers-color-scheme: dark){.demo-tag{color:var(--accent)}}
+.demo-tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(46px,7vw,76px);letter-spacing:.01em}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero-lead{font-size:18px;color:var(--muted);margin:20px 0 28px;max-width:54ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.hero-meta div strong{font-family:"Bebas Neue",sans-serif;font-size:28px;display:block;line-height:1;letter-spacing:.03em}
+.hero-meta div span{font-size:13px;color:var(--muted);font-weight:600}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:560px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+@media(max-width:900px){.hero-photo img{height:380px}}
+.hero-card{position:absolute;left:-14px;bottom:22px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;max-width:300px}
+@media(max-width:560px){.hero-card{left:12px;right:12px;max-width:none}}
+.hero-card .stars{color:var(--gold);font-size:15px;letter-spacing:2px}
+.hero-card strong{font-size:14.5px;display:block;line-height:1.3}
+.hero-card span{font-size:12.5px;color:var(--muted)}
+
+/* Info strip */
+.strip{background:var(--dark);color:#F3EAD6}
+@media (prefers-color-scheme: dark){.strip{background:#0C0A08}}
+.strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:20px 0}
+@media(max-width:860px){.strip-in{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.strip-in{grid-template-columns:1fr}}
+.strip-item{display:flex;gap:12px;align-items:flex-start;padding:6px 10px}
+.strip-item .ic{font-size:22px;line-height:1.2}
+.strip-item strong{display:block;font-size:14.5px}
+.strip-item span{font-size:13px;opacity:.82}
+
+/* Sections */
+section{padding:72px 0}
+@media(max-width:640px){section{padding:52px 0}}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.kicker{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.sec-head h2{font-size:clamp(34px,4.5vw,48px)}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:16.5px}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:center}
+@media(max-width:900px){.sobre-grid{grid-template-columns:1fr;gap:28px}}
+.sobre-grid img{width:100%;height:440px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}
+@media(max-width:640px){.sobre-grid img{height:300px}}
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent-dark);display:grid;place-items:center;font-weight:900;font-size:14px;margin-top:1px}
+@media (prefers-color-scheme: dark){.checks li::before{color:var(--accent)}}
+.checks li span{color:var(--muted);font-weight:500;display:block;font-size:14.5px}
+
+/* Serviços */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.serv-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.serv-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}}
+.serv{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column}
+.serv.featured{border:2px solid var(--accent);position:relative}
+.serv .badge{position:absolute;top:-13px;left:22px;background:var(--accent);color:#171106;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.serv .ic{font-size:30px;margin-bottom:12px}
+.serv h3{font-size:24px;letter-spacing:.03em;margin-bottom:8px}
+.serv p{color:var(--muted);font-size:14.5px;margin-bottom:18px;flex:1}
+.serv-meta{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:16px;margin-bottom:16px}
+.price{font-family:"Bebas Neue",sans-serif;font-size:30px;color:var(--accent-dark);letter-spacing:.02em}
+@media (prefers-color-scheme: dark){.price{color:var(--accent)}}
+.price small{font-size:13px;color:var(--muted);font-family:"Inter",sans-serif;font-weight:600}
+.dur{font-size:13px;color:var(--muted);font-weight:700}
+.serv .btn{width:100%}
+
+/* Galeria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;position:relative}
+.gal img{width:100%;height:260px;object-fit:cover;transition:transform .4s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-weight:700;font-size:14px}
+.gal figcaption span{display:block;font-weight:500;font-size:12.5px;opacity:.85}
+@media(max-width:640px){.gal img{height:190px}}
+
+/* Depoimentos */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.testi-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+.testi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.testi .stars{color:var(--gold);letter-spacing:3px;margin-bottom:12px}
+.testi p{font-size:15.5px}
+.testi footer{margin-top:18px;display:flex;gap:12px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--dark);color:var(--gold);display:grid;place-items:center;font-weight:800;flex:none;font-size:14px}
+.testi footer strong{display:block;font-size:14.5px;line-height:1.3}
+.testi footer span{font-size:12.5px;color:var(--muted)}
+
+/* Agendamento */
+.agenda-box{background:var(--dark);border-radius:26px;padding:44px;display:grid;grid-template-columns:1fr 1.1fr;gap:44px;color:#F3EAD6}
+@media(max-width:900px){.agenda-box{grid-template-columns:1fr;padding:28px;gap:28px}}
+.agenda-box h2{font-size:clamp(32px,4vw,44px);color:#fff}
+.agenda-box .lead{opacity:.85;margin-top:14px}
+.agenda-points{margin-top:24px;display:grid;gap:12px;font-weight:600;font-size:15px}
+.agenda-points div{display:flex;gap:10px;align-items:center}
+form.agenda{background:#fff;color:#211712;border-radius:18px;padding:26px;display:grid;gap:14px}
+@media (prefers-color-scheme: dark){form.agenda{background:#FFF9F1}}
+form.agenda label{font-size:13px;font-weight:800;letter-spacing:.02em;display:block;margin-bottom:6px}
+form.agenda input,form.agenda select{width:100%;min-height:50px;border:1.5px solid #E3D5C3;border-radius:12px;padding:12px 14px;font-size:16px;font-family:inherit;background:#FFFCF7;color:#211712}
+form.agenda input:focus,form.agenda select:focus{outline:2px solid var(--accent);border-color:transparent}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:480px){.f-row{grid-template-columns:1fr}}
+.form-msg{display:none;border-radius:12px;padding:16px;font-size:14.5px;line-height:1.55}
+.form-msg.ok{display:block;background:#E7F6EC;border:1px solid #9FD8AE;color:#14532D}
+.form-msg.err{display:block;background:#FDECEA;border:1px solid #F3B3AC;color:#7A1E12}
+.form-msg a{font-weight:800}
+
+/* Contato */
+.contato-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:860px){.contato-grid{grid-template-columns:1fr}}
+.info-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.info-card .ic{font-size:26px;margin-bottom:10px}
+.info-card h3{font-size:22px;margin-bottom:8px;letter-spacing:.03em}
+.info-card p,.info-card li{color:var(--muted);font-size:15px}
+.info-card ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.info-card ul li{display:flex;justify-content:space-between;gap:12px}
+.info-card a{color:var(--accent-dark);font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+@media (prefers-color-scheme: dark){.info-card a{color:var(--accent)}}
+
+/* Footer */
+footer.site{border-top:1px solid var(--line);padding:36px 0 44px;margin-top:8px}
+.foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+footer.site p{color:var(--muted);font-size:13.5px;max-width:62ch}
+.credit{margin-top:14px;font-size:13px;color:var(--muted)}
+.credit strong{color:var(--ink)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;font-size:27px;text-decoration:none;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.gal img{transition:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Navalha de Ouro Barbearia — início">
+      <span class="brand-mark">N</span>
+      <span><strong>Navalha de Ouro</strong><small>Barbearia • São Roque</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#depoimentos">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#agendamento">Agendar horário</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- 1. HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="demo-tag">Site de demonstração • Portfólio</span>
+        <h1>Corte na régua, barba na navalha, <em>estilo de ouro</em> em São Roque</h1>
+        <p class="hero-lead">Tradição de barbearia clássica com técnica moderna: degradê preciso, barboterapia com toalha quente e aquele atendimento que faz você voltar toda semana.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#agendamento">Agendar horário</a>
+          <a class="btn btn-outline" href="#servicos">Ver serviços →</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>4,9 ★</strong><span>avaliação dos clientes</span></div>
+          <div><strong>+8 anos</strong><span>de barbearia em São Roque</span></div>
+          <div><strong>Ter a Sáb</strong><span>09h–20h • Sáb até 18h</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80" alt="Barbeiro cortando o cabelo de um cliente com tesoura em barbearia" fetchpriority="high">
+        <div class="hero-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <strong>“O melhor degradê da região”</strong>
+            <span>— avaliação de cliente na cadeira</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. FAIXA DE INFORMAÇÕES -->
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div class="strip-item"><span class="ic">🕐</span><div><strong>Horários</strong><span>Ter–Sex 09h–20h • Sáb 08h–18h • Dom e Seg fechado</span></div></div>
+      <div class="strip-item"><span class="ic">📍</span><div><strong>Centro de São Roque – SP</strong><span>Rua das Navalhas, 456 — endereço fictício</span></div></div>
+      <div class="strip-item"><span class="ic">✂️</span><div><strong>Corte, barba e estilo</strong><span>Com ou sem agendamento, por ordem de chegada</span></div></div>
+      <div class="strip-item"><span class="ic">🍺</span><div><strong>Primeira bebida por nossa conta</strong><span>Café, água ou cerveja gelada enquanto espera</span></div></div>
+    </div>
+  </div>
+
+  <!-- 3. SOBRE -->
+  <section id="sobre">
+    <div class="wrap sobre-grid">
+      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" alt="Interior de barbearia clássica com cadeiras de barbeiro e espelhos" loading="lazy">
+      <div>
+        <p class="kicker">Nossa história</p>
+        <h2 style="font-size:clamp(34px,4.5vw,48px)">Tradição de navalha, capricho em cada detalhe</h2>
+        <p style="color:var(--muted);margin-top:16px">A Navalha de Ouro nasceu em São Roque da vontade de resgatar a barbearia de antigamente: conversa boa, navalha afiada e tempo para fazer bem feito. Hoje, unimos o ritual clássico — toalha quente, navalha e massagem — às técnicas atuais de degradê e pigmentação.</p>
+        <ul class="checks">
+          <li><div>Barbeiros especialistas<span>Equipe com mais de 8 anos de experiência em cortes clássicos e modernos.</span></div></li>
+          <li><div>Barboterapia com toalha quente<span>Ritual completo com navalha, óleos essenciais e massagem facial.</span></div></li>
+          <li><div>Produtos premium inclusos<span>Finalização com pomada, balm e perfume de barbearia, sem custo extra.</span></div></li>
+          <li><div>Horário marcado, sem espera<span>Agende pelo site e chegue direto para a cadeira, no seu horário.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SERVIÇOS E PREÇOS -->
+  <section id="servicos" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="kicker">Serviços e preços</p>
+        <h2>Escolha seu estilo</h2>
+        <p>Preços de demonstração, claros e sem surpresa — como em uma barbearia real. Toque em Agendar para reservar o seu horário.</p>
+      </div>
+      <div class="serv-grid">
+        <article class="serv reveal">
+          <div class="ic">✂️</div>
+          <h3>Corte Masculino</h3>
+          <p>Degradê, social, militar ou tesoura — com lavagem, finalização com pomada e perfume de barbearia.</p>
+          <div class="serv-meta"><span class="price">R$ 45</span><span class="dur">⏱ 40 min</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Corte Masculino">Agendar</a>
+        </article>
+        <article class="serv reveal">
+          <div class="ic">🪒</div>
+          <h3>Barba na Navalha</h3>
+          <p>Barboterapia completa: toalha quente, navalha, óleos essenciais, balm refrescante e massagem facial.</p>
+          <div class="serv-meta"><span class="price">R$ 35</span><span class="dur">⏱ 35 min</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Barba na Navalha">Agendar</a>
+        </article>
+        <article class="serv featured reveal">
+          <span class="badge">Mais pedido</span>
+          <div class="ic">👑</div>
+          <h3>Corte + Barba</h3>
+          <p>O combo completo da casa: corte no seu estilo + barboterapia com toalha quente e finalização premium.</p>
+          <div class="serv-meta"><span class="price">R$ 70 <small>/ combo</small></span><span class="dur">⏱ 1h15</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Corte + Barba">Agendar</a>
+        </article>
+        <article class="serv reveal">
+          <div class="ic">👁️</div>
+          <h3>Sobrancelha</h3>
+          <p>Desenho e alinhamento na navalha e na pinça, respeitando o formato natural do seu rosto.</p>
+          <div class="serv-meta"><span class="price">R$ 20</span><span class="dur">⏱ 15 min</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Sobrancelha">Agendar</a>
+        </article>
+        <article class="serv reveal">
+          <div class="ic">🎨</div>
+          <h3>Pigmentação</h3>
+          <p>Correção de falhas da barba e do cabelo com pigmentação de acabamento natural e duradouro.</p>
+          <div class="serv-meta"><span class="price">R$ 30</span><span class="dur">⏱ 25 min</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Pigmentação">Agendar</a>
+        </article>
+        <article class="serv reveal">
+          <div class="ic">💎</div>
+          <h3>Plano VIP Mensal</h3>
+          <p>Assinatura com cortes ilimitados no mês, 2 barbas inclusas e prioridade total na agenda.</p>
+          <div class="serv-meta"><span class="price">R$ 129 <small>/ mês</small></span><span class="dur">⏱ Ilimitado</span></div>
+          <a class="btn btn-primary" href="#agendamento" data-servico="Plano VIP Mensal">Agendar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. GALERIA -->
+  <section id="galeria">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Galeria de cortes</p>
+        <h2>Estilos que saem da nossa cadeira</h2>
+        <p>Fotos ilustrativas de demonstração. Traga a referência do estilo que você quer e a gente reproduz.</p>
+      </div>
+      <div class="gal">
+        <figure><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1200&q=80" alt="Cliente recebendo corte de cabelo masculino moderno" loading="lazy"><figcaption>Degradê navalhado<span>Fade alto com acabamento na navalha</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&q=80" alt="Barbeiro aparando e desenhando a barba de um cliente" loading="lazy"><figcaption>Barba desenhada<span>Contorno preciso e toalha quente</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=80" alt="Ferramentas clássicas de barbeiro sobre bancada" loading="lazy"><figcaption>Ritual clássico<span>Navalha, tesoura e técnica tradicional</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=80" alt="Retrato masculino com barba bem cuidada e corte social" loading="lazy"><figcaption>Social clássico<span>Elegante para trabalho e eventos</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DEPOIMENTOS -->
+  <section id="depoimentos" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="kicker">Avaliações</p>
+        <h2>Quem corta aqui, recomenda</h2>
+        <p>Depoimentos fictícios de demonstração, no formato que uma barbearia real exibiria.</p>
+      </div>
+      <div class="testi-grid">
+        <article class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Faço o degradê aqui há mais de um ano e nunca saiu torto. Agendo pelo celular, chego e sento direto na cadeira. Sem espera, sem enrolação.”</p>
+          <footer><span class="avatar">RM</span><div><strong>Rafael M.</strong><span>São Roque – SP • Corte + Barba</span></div></footer>
+        </article>
+        <article class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>“A barboterapia com toalha quente é outro nível. Saí de lá renovado para o meu casamento — e as fotos ficaram impecáveis.”</p>
+          <footer><span class="avatar">DS</span><div><strong>Diego S.</strong><span>Mairinque – SP • Barba na Navalha</span></div></footer>
+        </article>
+        <article class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Assinei o plano VIP e vale cada real: corto toda semana, sempre no horário, e o atendimento é de primeira do início ao fim.”</p>
+          <footer><span class="avatar">AT</span><div><strong>André T.</strong><span>São Roque – SP • Plano VIP</span></div></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AGENDAMENTO -->
+  <section id="agendamento" style="padding-top:8px">
+    <div class="wrap">
+      <div class="agenda-box">
+        <div>
+          <h2>Agende seu horário em menos de 1 minuto</h2>
+          <p class="lead">Preencha ao lado e confirme pelo WhatsApp. Se precisar remarcar, é só chamar a gente — sem taxa e sem burocracia.</p>
+          <div class="agenda-points">
+            <div>📅 &nbsp;Agendamento Ter–Sáb, conforme a agenda</div>
+            <div>⏱ &nbsp;Chegue 5 minutos antes do seu horário</div>
+            <div>💈 &nbsp;Escolha seu barbeiro de confiança</div>
+          </div>
+        </div>
+        <form class="agenda" id="agendaForm" novalidate>
+          <div>
+            <label for="aNome">Seu nome</label>
+            <input id="aNome" type="text" placeholder="Ex.: Carlos Silva" autocomplete="name" required>
+          </div>
+          <div class="f-row">
+            <div>
+              <label for="aServico">Serviço</label>
+              <select id="aServico" required>
+                <option value="">Selecione…</option>
+                <option>Corte Masculino</option>
+                <option>Barba na Navalha</option>
+                <option>Corte + Barba</option>
+                <option>Sobrancelha</option>
+                <option>Pigmentação</option>
+                <option>Plano VIP Mensal</option>
+              </select>
+            </div>
+            <div>
+              <label for="aBarbeiro">Barbeiro</label>
+              <select id="aBarbeiro" required>
+                <option value="">Selecione…</option>
+                <option>Sem preferência</option>
+                <option>Mestre Oliveira</option>
+                <option>Thiago Navalha</option>
+                <option>Lucas Prado</option>
+              </select>
+            </div>
+          </div>
+          <div class="f-row">
+            <div>
+              <label for="aData">Data</label>
+              <input id="aData" type="date" required>
+            </div>
+            <div>
+              <label for="aHora">Horário</label>
+              <select id="aHora" required>
+                <option value="">Selecione…</option>
+                <option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option>
+                <option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option>
+                <option>17:00</option><option>18:00</option><option>19:00</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-whats" type="submit" style="width:100%">Confirmar agendamento pelo WhatsApp</button>
+          <div class="form-msg" id="formMsg" role="status"></div>
+          <p style="font-size:12.5px;color:#6B6052;text-align:center">Demonstração: o botão abre o WhatsApp no número fictício (11) 99999-9999.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTATO / LOCALIZAÇÃO -->
+  <section id="contato" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Visite a gente</p>
+        <h2>Horários e contato</h2>
+      </div>
+      <div class="contato-grid">
+        <div class="info-card">
+          <div class="ic">📍</div>
+          <h3>Endereço</h3>
+          <p>Rua das Navalhas, 456 — Centro<br>São Roque – SP<br><br>Endereço fictício, usado apenas nesta demonstração. Estacionamento na mesma rua e ponto de ônibus a 2 minutos.</p>
+        </div>
+        <div class="info-card">
+          <div class="ic">🕐</div>
+          <h3>Horários</h3>
+          <ul>
+            <li><span>Terça a sexta</span><strong>09h–20h</strong></li>
+            <li><span>Sábado</span><strong>08h–18h</strong></li>
+            <li><span>Domingo</span><strong>Fechado</strong></li>
+            <li><span>Segunda</span><strong>Fechado</strong></li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <div class="ic">💬</div>
+          <h3>Fale com a gente</h3>
+          <p>Agendamentos, dúvidas e parcerias:<br>
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Navalha%20de%20Ouro." target="_blank" rel="noopener">WhatsApp (11) 99999-9999</a><br>
+          <span style="font-size:13px">Número fictício de demonstração</span><br><br>
+          contato@navalhadeouro.example</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="#inicio" style="margin-bottom:12px">
+        <span class="brand-mark">N</span>
+        <span><strong>Navalha de Ouro</strong><small>Barbearia • São Roque</small></span>
+      </a>
+      <p>Barbearia premium em São Roque – SP. Corte, barba, pigmentação e o ritual clássico da navalha, com horário marcado e sem espera.</p>
+      <p class="credit">Site de demonstração criado por <strong>Vinícius Almendanha de Souza</strong> — Desenvolvedor Front-End • HTML, CSS e JavaScript • FATEC São Roque. Barbearia, preços, depoimentos e contatos são fictícios, para fins de portfólio.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-outline" href="#servicos" style="min-height:44px;padding:10px 18px">Serviços</a>
+      <a class="btn btn-primary" href="#agendamento" style="min-height:44px;padding:10px 18px">Agendar horário</a>
+    </div>
+  </div>
+</footer>
+
+<!-- 9. BOTÃO FLUTUANTE WHATSAPP -->
+<a class="wa-float" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Navalha%20de%20Ouro%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp (número fictício de demonstração)">💬</a>
+
+<script>
+(function(){
+  // Menu mobile
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
+    btn.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.textContent='☰'; btn.setAttribute('aria-expanded','false'); btn.setAttribute('aria-label','Abrir menu'); }});
+
+  // Botões "Agendar" dos serviços pré-selecionam o serviço no formulário
+  var servicoSelect=document.getElementById('aServico');
+  document.querySelectorAll('[data-servico]').forEach(function(link){
+    link.addEventListener('click',function(){ servicoSelect.value=link.getAttribute('data-servico'); });
+  });
+
+  // Agendamento -> WhatsApp
+  var form=document.getElementById('agendaForm'), msg=document.getElementById('formMsg');
+  var dateInput=document.getElementById('aData');
+  var today=new Date(); var iso=today.toISOString().split('T')[0]; dateInput.min=iso;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('aNome').value.trim();
+    var servico=servicoSelect.value, barbeiro=document.getElementById('aBarbeiro').value;
+    var data=dateInput.value, hora=document.getElementById('aHora').value;
+    msg.className='form-msg';
+    if(!nome||!servico||!barbeiro||!data||!hora){
+      msg.classList.add('err');
+      msg.textContent='Preencha nome, serviço, barbeiro, data e horário para confirmar o agendamento.';
+      return;
+    }
+    var dataBR=data.split('-').reverse().join('/');
+    var texto='Olá, Navalha de Ouro! Quero agendar um horário.\n\nNome: '+nome+'\nServiço: '+servico+'\nBarbeiro: '+barbeiro+'\nData: '+dataBR+'\nHorário: '+hora;
+    var url='https://wa.me/5511999999999?text='+encodeURIComponent(texto);
+    msg.classList.add('ok');
+    msg.innerHTML='Agendamento pronto, <strong>'+nome.split(' ')[0]+'</strong>! <strong>'+servico+'</strong> com <strong>'+barbeiro+'</strong> em <strong>'+dataBR+' às '+hora+'</strong>. <a href="'+url+'" target="_blank" rel="noopener">Toque aqui para confirmar no WhatsApp →</a><br><span style="font-size:13px">Número fictício de demonstração: (11) 99999-9999.</span>';
+    window.open(url,'_blank','noopener');
+  });
+
+  // Reveal on scroll
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); } });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>
